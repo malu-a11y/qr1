@@ -1,0 +1,19 @@
+{
+  "name": "QRリーダー - オフラインQRスキャナー",
+  "short_name": "QRリーダー",
+  "description": "Androidで使えるオフライン対応QRコードリーダー",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

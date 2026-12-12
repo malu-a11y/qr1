@@ -1,0 +1,21 @@
+{
+  "name": "qr1",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "prepare:worker": "node scripts/prepare-worker.js",
+    "predev": "npm run prepare:worker",
+    "dev": "vite --host 0.0.0.0",
+    "prebuild": "npm run prepare:worker",
+    "build": "vite build",
+    "prepreview": "npm run prepare:worker",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "qr-scanner": "^1.4.2"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
