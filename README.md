@@ -20,3 +20,4 @@ npm run dev
 ## GitHub Pagesへの公開
 
 `main` ブランチへのpushでGitHub Actionsがビルド・公開します。公開URLは <https://malu-a11y.github.io/qr1/> です。
+初回はリポジトリの Settings > Pages で、Build and deployment の Source を「GitHub Actions」に設定してください。
